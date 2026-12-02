@@ -1,24 +1,24 @@
 class Ctio < Formula
   desc "Composable CLI for the Conversion Tools API"
   homepage "https://github.com/conversiontools/ctio"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/conversiontools/ctio/releases/download/v0.9.1/ctio-darwin-arm64"
-      sha256 "7dc6b0f297c48d9d2d367ad7165989240adf9255ca30ac5a666e1f05bef48fac"
+      url "https://github.com/conversiontools/ctio/releases/download/v0.9.2/ctio-darwin-arm64"
+      sha256 "f386fbd6d4dd6eaf42c1ba8a13e0eb2b233eaf66b5c8fb5c86f59822b09bf25c"
     end
     on_intel do
-      url "https://github.com/conversiontools/ctio/releases/download/v0.9.1/ctio-darwin-x64"
-      sha256 "cf5c5ad6b6248bdbc96f8206199b673d5da42d4759a8f32850f20dedf18d13d6"
+      url "https://github.com/conversiontools/ctio/releases/download/v0.9.2/ctio-darwin-x64"
+      sha256 "ec9fd594870d0b1e8b6d8ba726cbeb9e0c344ceeec268de0e462065bbd13dc1d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/conversiontools/ctio/releases/download/v0.9.1/ctio-linux-x64"
-      sha256 "2f72f2b2fb68daa581b1e816eb322685d0cb7ad899e018bd764ad1307dc933f4"
+      url "https://github.com/conversiontools/ctio/releases/download/v0.9.2/ctio-linux-x64"
+      sha256 "86c17b2fa44b70d9184e325777c6a10ba914ca818ec2aa3fe649861447ad4a76"
     end
   end
 
